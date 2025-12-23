@@ -1,0 +1,321 @@
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+#footer {
+    margin: 3em 0;
+}
+
+.content-right {
+    border-bottom: 1px solid rgba(163, 203, 255, 0.16) !important;
+    margin-bottom: 4px;
+}
+
+.content-left {
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(163, 203, 255, 0.16) !important;
+    margin-bottom: 4px;
+}
+
+.home_page_content {
+    padding-bottom: 1.6rem;
+    border-bottom: 1px solid rgba(163, 203, 255, 0.16) !important;
+    margin-bottom: 4px;
+}
+
+.mt-2-5 {
+    margin-top: .75rem !important;
+}
+
+.mb-2-5 {
+    margin-bottom: .75rem !important;
+}
+
+.youtube-colour {
+    background-color: #cc0000;
+}
+
+.youtube-border-colour {
+    border-color: #cc0000;
+}
+
+.text-decoration-underline {
+    text-decoration: underline;
+}
+
+.right-height {
+    height: 320px;
+}
+
+.topnavbar {
+    display: inline-block;
+}
+
+.location-input {
+    position: relative;
+}
+
+.search-box .search-box-icon {
+    z-index: 999 !important;
+}
+
+.search-box-icon {
+    right: 0.9rem !important;
+    left: unset !important;
+    cursor: pointer;
+}
+
+.location-box-icon {
+    z-index: 999;
+    top: 50%;
+    left: 0.9rem !important;
+    cursor: pointer;
+    -webkit-transform: translateY(-48%);
+    -ms-transform: translateY(-48%);
+    transform: translateY(-48%);
+}
+
+.Cropped-border {
+    border: 6px solid #fff;
+    object-fit: contain;
+}
+
+.main_image {
+    height: calc(100%) !important;
+}
+
+.pac-container {
+    z-index: 1021;
+}
+
+#LightMode {
+    cursor: pointer;
+}
+
+#darkMode {
+    cursor: pointer;
+}
+
+.custom-search-left {
+    border-radius: 50rem 0rem 0rem 50rem !important;
+    margin-right: -1px;
+}
+
+.custom-search-right {
+    border-radius: 0rem 50rem 50rem 0rem !important;
+}
+
+.nav-link-text {
+    white-space: break-spaces;
+}
+
+.Listing-Description {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.Listing-title {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.Listing-Location {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.breadcrumb-item+.breadcrumb-item::before {
+    line-height: 21px !important;
+}
+
+.float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    right: 40px;
+    background-color: #25d366;
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    z-index: 100;
+}
+
+.my-float {
+    margin-top: 16px;
+}
+
+.float:hover {
+    color: #25d366;
+    background: #fff;
+}
+
+.TitleEmphasis-100 {
+    width: 92% !important;
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.TitleEmphasis-auto {
+    max-width: 150px !important;
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.TitleEmphasis {
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+
+#content {
+    color: #000 !important;
+}
+
+#firstHeading {
+    color: #000 !important;
+}
+
+#bodyContent p {
+    color: #000 !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: 36px !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    line-height: 36px !important;
+}
+
+.select2-container .select2-selection--single {
+    height: 36px !important;
+}
+
+.navbar-vertical {
+    z-index: 1099 !important;
+}
+
+.navbar-vertical .navbar-nav {
+    font-size: 0.750rem !important;
+}
+
+.wpb_wrapper * {
+    font-size: 0.83333rem;
+    font-weight: normal;
+    margin: 0;
+}
+
+#loader {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    z-index: 1;
+    width: 120px;
+    height: 120px;
+    margin: -76px 0 0 -76px;
+    border: 16px solid #f3f3f3;
+    border-radius: 50%;
+    border-top: 16px solid #18479e;
+    -webkit-animation: spin 2s linear infinite;
+    animation: spin 2s linear infinite;
+}
+
+.Listing-Description * {
+    font-size: 0.83333rem;
+}
+
+@-webkit-keyframes spin {
+    0% {
+        -webkit-transform: rotate(0deg);
+    }
+    100% {
+        -webkit-transform: rotate(360deg);
+    }
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* Add animation to "page content" */
+
+.animate-bottom {
+    position: relative;
+    -webkit-animation-name: animatebottom;
+    -webkit-animation-duration: 1s;
+    animation-name: animatebottom;
+    animation-duration: 1s
+}
+
+@-webkit-keyframes animatebottom {
+    from {
+        bottom: -100px;
+        opacity: 0
+    }
+    to {
+        bottom: 0px;
+        opacity: 1
+    }
+}
+
+@keyframes animatebottom {
+    from {
+        bottom: -100px;
+        opacity: 0
+    }
+    to {
+        bottom: 0;
+        opacity: 1
+    }
+}
+
+.loaderOverlay {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: #132238;
+    top: 0;
+    left: 0;
+    z-index: 99999;
+}
+
+@media (max-width: 575.98px) {
+    .dropdown-menu-right.show {
+        min-width: 340px !important;
+    }
+    .location-box-icon {
+        right: 1rem;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .dropdown-menu-right.show {
+        min-width: 340px !important;
+    }
+    .location-box-icon {
+        right: 1rem;
+    }
+}
+
+@media (min-width: 992px) {}
+
+@media (min-width: 1200px) {}
